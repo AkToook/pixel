@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<!-- saved from url=(0090)file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixel Studio — Agence &amp; studio web à Reims et Paris</title>
+<meta name="description" content="Agence &amp; studio de web design à Reims et Paris : création de sites web qui convertissent, SEO local, copywriting inclus. Livraison en 72h à 2 semaines, devis gratuit.">
+<meta property="og:title" content="Pixel Studio — Agence &amp; studio web à Reims et Paris">
+<meta property="og:description" content="Des sites web qui convertissent. Design sur mesure, livraison rapide.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/css2" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF7EE;
+  --bg-soft:#F5EDDB;
+  --bg-blue:#FBF1D2;
+  --ink:#0A1A30;
+  --ink-2:#33455E;
+  --muted:#6B7C93;
+  --line:#ECE3D0;
+  --blue:#1D4ED8;
+  --blue-2:#3B82F6;
+  --sky:#38BDF8;
+  --green:#16A34A;
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+  --r:18px;
+  --maxw:1200px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+::selection{background:var(--blue);color:#fff}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--bg-soft)}
+::-webkit-scrollbar-thumb{background:#C7D6EF;border-radius:10px}
+
+h1,h2,h3,h4{font-family:var(--display);font-weight:800;letter-spacing:-.035em;line-height:1.02;color:var(--ink)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-weight:600;font-size:15px;border-radius:50px;padding:15px 26px;transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;border:none;white-space:nowrap}
+.btn-pri{background:var(--ink);color:#fff}
+.btn-pri:hover{transform:translateY(-2px);background:var(--blue)}
+.btn-blue{background:linear-gradient(120deg,var(--blue),var(--blue-2));color:#fff;box-shadow:0 10px 28px rgba(29,78,216,.28)}
+.btn-blue:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(29,78,216,.36)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn svg{width:16px;height:16px}
+
+/* Nav */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;transition:background .3s,box-shadow .3s,border-color .3s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(255,255,255,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:var(--display);font-size:23px;font-weight:800;letter-spacing:-.04em}
+.logo span{color:var(--blue)}
+.nav-menu{display:flex;align-items:center;gap:34px;list-style:none}
+.nav-menu a{font-size:15px;color:var(--ink-2);font-weight:500;transition:color .2s}
+.nav-menu a:hover{color:var(--blue)}
+.nav-r{display:flex;align-items:center;gap:14px}
+.burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+
+/* Hero */
+.hero{padding:170px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-280px;right:-180px;width:760px;height:760px;background:radial-gradient(circle,rgba(245,194,66,.22),transparent 62%);z-index:-1}
+.hero::after{content:"";position:absolute;bottom:-200px;left:-180px;width:620px;height:620px;background:radial-gradient(circle,rgba(56,189,248,.14),transparent 62%);z-index:-1}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--blue);background:var(--bg-blue);border:1px solid #EDD8A0;padding:8px 16px;border-radius:50px;margin-bottom:26px}
+.hero .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(22,163,74,.15)}
+.hero h1{font-size:clamp(42px,7.5vw,92px);max-width:14ch}
+.hero h1 .grad{background:linear-gradient(115deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p.lead{font-size:clamp(17px,2vw,21px);color:var(--ink-2);max-width:54ch;margin:28px 0 36px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:40px;flex-wrap:wrap;margin-top:54px;padding-top:34px;border-top:1px solid var(--line)}
+.hero-meta .n{font-family:var(--display);font-size:34px;font-weight:800;letter-spacing:-.04em}
+.hero-meta .l{font-size:14px;color:var(--muted)}
+
+/* Marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--bg-soft)}
+.marquee-track{display:flex;gap:54px;white-space:nowrap;width:max-content;animation:scrollx 34s linear infinite}
+.marquee-track span{font-family:var(--display);font-size:18px;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:54px}
+.marquee-track span::after{content:"✦";color:var(--blue-2)}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* Section shell */
+section{padding:108px 0}
+.sec-head{max-width:760px;margin-bottom:56px}
+.sec-head.center{margin:0 auto 56px;text-align:center}
+.tag{font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.sec-head.center .tag{justify-content:center}
+.tag::before{content:"";width:26px;height:1px;background:var(--blue)}
+.sec-head.center .tag::before{display:none}
+.sec-head h2{font-size:clamp(32px,4.6vw,56px)}
+.sec-head p{font-size:18px;color:var(--muted);margin-top:18px}
+.soft{background:var(--bg-soft)}
+
+/* Services — big numbered rows */
+.srv-row{display:grid;grid-template-columns:80px 1fr auto;gap:28px;align-items:center;padding:34px 8px;border-top:1px solid var(--line);transition:padding-left .3s,background .3s;cursor:default}
+.srv-row:last-child{border-bottom:1px solid var(--line)}
+.srv-row:hover{padding-left:24px;background:linear-gradient(90deg,var(--bg-blue),transparent)}
+.srv-num{font-family:var(--display);font-size:18px;font-weight:600;color:var(--blue)}
+.srv-row h3{font-size:clamp(24px,3vw,34px)}
+.srv-row p{color:var(--muted);margin-top:8px;max-width:60ch;font-size:15px}
+.srv-arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--blue);transition:.25s;flex-shrink:0}
+.srv-row:hover .srv-arrow{background:var(--blue);color:#fff;border-color:var(--blue);transform:rotate(-45deg)}
+
+/* Work grid */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.work-card{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;color:#fff;isolation:isolate;transition:transform .3s,box-shadow .3s}
+.work-card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(10,26,48,.18)}
+.work-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,48,.05),rgba(10,26,48,.62))}
+.work-card .k{font-size:13px;font-weight:600;letter-spacing:.04em;opacity:.9;font-family:var(--display)}
+.work-card h3{color:#fff;font-size:25px;margin-top:6px}
+.work-card p{font-size:14px;opacity:.92;margin-top:8px}
+.wc1{background:linear-gradient(150deg,rgba(10,26,48,.35),rgba(29,78,216,.35)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80') center/cover}
+.wc2{background:linear-gradient(150deg,rgba(10,26,48,.35),rgba(29,78,216,.35)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80') center/cover}
+.wc3{background:linear-gradient(150deg,rgba(10,26,48,.35),rgba(29,78,216,.35)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80') center/cover}
+.wc4{background:linear-gradient(150deg,rgba(10,26,48,.35),rgba(29,78,216,.35)),url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=700&q=80') center/cover}
+.wc5{background:linear-gradient(150deg,rgba(10,26,48,.35),rgba(29,78,216,.35)),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700&q=80') center/cover}
+.wc6{background:linear-gradient(150deg,rgba(10,26,48,.35),rgba(29,78,216,.35)),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700&q=80') center/cover}
+
+/* Process */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.proc{padding:30px;border-radius:var(--r);background:var(--bg);border:1px solid var(--line);transition:.25s}
+.proc:hover{border-color:var(--blue-2);transform:translateY(-4px);box-shadow:0 18px 40px rgba(29,78,216,.1)}
+.proc .s{font-family:var(--display);font-size:14px;font-weight:600;color:var(--blue);margin-bottom:18px}
+.proc h3{font-size:20px;margin-bottom:10px}
+.proc p{font-size:14px;color:var(--muted)}
+
+/* Pricing */
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
+@media(max-width:1080px){.tiers{grid-template-columns:repeat(2,1fr)}}
+.tier{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:32px 26px;position:relative;transition:.25s}
+.tier:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(10,26,48,.1)}
+.tier.feat{background:var(--ink);border-color:var(--ink)}
+.tier.feat *{color:#fff}
+.tier.feat .price{color:#fff}
+.tier .pop{position:absolute;top:-13px;left:30px;background:linear-gradient(120deg,var(--blue),var(--sky));color:#fff;font-family:var(--display);font-size:12px;font-weight:600;padding:6px 15px;border-radius:50px}
+.tier .cat{font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tier.feat .cat{color:var(--sky)}
+.tier .name{font-family:var(--display);font-size:27px;font-weight:800;letter-spacing:-.03em;margin:6px 0 14px}
+.tier .price{font-family:var(--display);font-size:42px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.tier .price small{font-size:15px;font-weight:500;color:var(--muted)}
+.tier.feat .price small{color:rgba(255,255,255,.6)}
+.tier .desc{font-size:14px;color:var(--ink-2);margin:16px 0 22px;min-height:62px}
+.tier.feat .desc{color:rgba(255,255,255,.78)}
+.tier ul{list-style:none;margin-bottom:26px}
+.tier li{font-size:14.5px;padding:9px 0 9px 28px;position:relative;border-top:1px solid var(--line)}
+.tier.feat li{border-color:rgba(255,255,255,.12)}
+.tier li:first-child{border-top:none}
+.tier li::before{content:"";position:absolute;left:0;top:14px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.tier.feat li::before{border-color:var(--sky)}
+.tier .btn{width:100%;justify-content:center}
+
+/* Quote */
+.quote-sec{background:linear-gradient(135deg,var(--blue),#0B2E8A);color:#fff;border-radius:0}
+.quote{max-width:900px;margin:0 auto;text-align:center}
+.quote .stars{color:#FFD166;font-size:18px;letter-spacing:3px;margin-bottom:24px}
+.quote blockquote{font-family:var(--display);font-size:clamp(24px,3.4vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.18;color:#fff}
+.quote .who{margin-top:28px;font-size:15px;color:rgba(255,255,255,.8)}
+.quote .who strong{color:#fff}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:26px 0;font-family:var(--display);font-size:19px;font-weight:600;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--body);font-size:26px;font-weight:300;color:var(--blue);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 0 26px;color:var(--ink-2);font-size:15.5px;line-height:1.75;max-width:68ch}
+.faq .ans strong{color:var(--ink)}
+
+/* CTA */
+.cta{text-align:center}
+.cta h2{font-size:clamp(38px,6vw,78px);max-width:16ch;margin:0 auto}
+.cta p{font-size:19px;color:var(--muted);max-width:52ch;margin:24px auto 38px}
+.cta .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta .feats{display:flex;gap:14px 30px;justify-content:center;flex-wrap:wrap;margin-top:34px;font-size:14px;color:var(--ink-2)}
+.cta .feats span{display:inline-flex;align-items:center;gap:8px}
+.cta .feats span::before{content:"✓";color:var(--green);font-weight:700}
+
+/* Footer */
+footer{background:var(--ink);color:#fff;padding:70px 0 36px}
+.foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-top .logo{color:#fff;font-size:26px}
+.foot-top .logo span{color:var(--sky)}
+.foot-brand p{color:rgba(255,255,255,.6);max-width:34ch;margin-top:14px;font-size:14.5px}
+.foot-cols{display:flex;gap:64px;flex-wrap:wrap}
+.foot-col h4{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:16px;font-weight:600}
+.foot-col a{display:block;color:rgba(255,255,255,.82);font-size:14.5px;padding:5px 0;transition:color .2s}
+.foot-col a:hover{color:var(--sky)}
+.foot-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:26px;font-size:13px;color:rgba(255,255,255,.5)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* WhatsApp float */
+.wa{position:fixed;bottom:24px;right:24px;z-index:900;display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-family:var(--display);font-weight:600;font-size:14px;padding:13px 19px;border-radius:50px;box-shadow:0 10px 30px rgba(37,211,102,.4);transition:transform .2s}
+.wa:hover{transform:translateY(-2px)}
+
+@media(max-width:900px){
+  .nav-menu{display:none;position:fixed;top:74px;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:18px 28px;gap:0}
+  .nav-menu.open{display:flex}
+  .nav-menu li{width:100%;padding:13px 0;border-bottom:1px solid var(--line)}
+  .burger{display:flex}
+  .work-grid,.proc-grid,.tiers,.srv-cats,.hero-grid,.proj-grid,.ups-grid{grid-template-columns:1fr}
+  .srv-row{grid-template-columns:1fr;gap:8px}
+  .srv-arrow{display:none}
+  .hero-meta{gap:26px}
+  section{padding:74px 0}
+}
+
+.hero-center{text-align:center;padding-top:150px}
+.hero-center .wrap{max-width:1040px}
+.hero-center h1{margin:0 auto;max-width:none;font-size:clamp(48px,9.5vw,112px)}
+.hero-center .lead{margin-left:auto;margin-right:auto}
+.hero-center .hero-cta,.hero-center .hero-meta{justify-content:center}
+.rotator .word{display:inline-block;background:linear-gradient(115deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:rotIn .5s cubic-bezier(.16,1,.3,1)}
+@keyframes rotIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.srv-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.srv-cat{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;transition:.25s}
+.srv-cat:hover{border-color:var(--blue-2);box-shadow:0 18px 40px rgba(29,78,216,.08);transform:translateY(-4px)}
+.srv-cat .ico{margin-bottom:14px}.srv-cat .ico img{width:48px;height:48px}.proc .s img.vico{width:34px;height:34px}
+.srv-cat h3{font-size:22px;margin-bottom:16px}.srv-cat ul{list-style:none}
+.srv-cat li{font-size:15px;color:var(--ink-2);padding:9px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:9px;transition:color .2s}
+.srv-cat li:first-child{border-top:none}.srv-cat li:hover{color:var(--blue)}
+.srv-cat li::before{content:"→";color:var(--blue);font-size:13px;font-weight:600}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.25s}
+.proj:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(10,26,48,.12);border-color:var(--blue-2)}
+.proj-thumb{height:160px;display:flex;align-items:center;justify-content:center}
+.proj-thumb img{width:60px;height:60px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
+.proj-body{padding:22px}.proj-tag{font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--blue)}
+.proj-body h3{font-size:21px;margin:6px 0 8px}.proj-body p{font-size:14px;color:var(--muted)}
+.pt1{background:linear-gradient(150deg,#0F2A6B,#2563EB)}.pt2{background:linear-gradient(150deg,#1D4ED8,#38BDF8)}.pt3{background:linear-gradient(150deg,#0B3B66,#0EA5E9)}.pt4{background:linear-gradient(150deg,#13315C,#3B82F6)}.pt5{background:linear-gradient(150deg,#1E40AF,#60A5FA)}.pt6{background:linear-gradient(150deg,#0C4A6E,#38BDF8)}
+.ups-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:900px;margin:0 auto}
+.ups{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:30px 28px;transition:.25s}
+.ups:hover{transform:translateY(-4px);box-shadow:0 20px 46px rgba(10,26,48,.1);border-color:var(--blue-2)}
+.ups-ico img{width:42px;height:42px;margin-bottom:14px}.ups h3{font-size:22px;margin-bottom:8px}
+.ups-price{display:inline-block;font-family:var(--display);font-weight:800;font-size:16px;color:#fff;background:linear-gradient(120deg,#D4A017,#F5C518);padding:5px 14px;border-radius:50px;margin-bottom:14px}
+.ups p{font-size:14.5px;color:var(--ink-2);line-height:1.7;margin-bottom:20px}.ups p strong{color:var(--ink)}
+</style>
+<link rel="canonical" href="https://pixelstudio.xyz/">
+<meta property="og:url" content="https://pixelstudio.xyz/">
+<meta property="og:site_name" content="Pixel Studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixel Studio — Agence &amp; studio web à Reims et Paris">
+<meta name="twitter:description" content="Création de sites web qui convertissent à Reims et Paris.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Studio","description":"Studio de web design : création de sites web qui convertissent, à Reims et Paris.","url":"https://pixelstudio.xyz/","telephone":"+33620757517","priceRange":"€€","areaServed":["Reims","Paris","France"],"address":{"@type":"PostalAddress","addressLocality":"Reims","addressCountry":"FR"}}
+</script>
+</head>
+<body>
+
+<header id="header" class="scrolled">
+  <div class="wrap nav">
+    <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#top" class="logo">Pixel<span> Studio</span></a>
+    <ul class="nav-menu" id="menu">
+      <li><a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#services">Services</a></li>
+      <li><a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#projets">Projets</a></li>
+      <li><a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#work">Réalisations</a></li>
+      <li><a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#offres">Offres</a></li>
+      <li><a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-r">
+      <a class="btn btn-blue" href="https://wa.me/33620757517?text=Bonjour%2C%20je%20veux%20discuter%20d%27un%20projet%20de%20site%20web%20%F0%9F%91%8B">Démarrer un projet</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero hero-center">
+  <div class="wrap">
+    <h1 class="reveal in" style="transition-delay: 0ms;">Des sites web pour<br><span class="rotator"><span class="word" id="rotator" style="">pizzerias</span></span></h1>
+    <p class="lead reveal in" style="transition-delay: 40ms;">Restaurants, pizzerias, kebabs, agences, SaaS, startups, artisans, commerces… On crée le site qui fait vendre le vôtre. Sur mesure, livré en 72h à 2 semaines.</p>
+    <div class="hero-cta reveal in" style="transition-delay: 80ms;">
+      <a class="btn btn-blue" href="https://wa.me/33620757517?text=Bonjour%2C%20je%20souhaite%20un%20appel%20gratuit%20avec%20Pixel%20Studio%20%F0%9F%91%8B">Réserver un appel gratuit
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a class="btn btn-ghost" href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#projets">Voir nos projets</a>
+    </div>
+    <div class="hero-meta reveal in" style="transition-delay: 120ms;">
+      <div><div class="n">10</div><div class="l">Clients servis</div></div>
+      <div><div class="n">72h</div><div class="l">à 2 semaines</div></div>
+      <div><div class="n">4.9<span style="color:var(--sky)">★</span></div><div class="l">Note clients</div></div>
+      <div><div class="n">100%</div><div class="l">Sur mesure</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Design premium<span></span>Copywriting inclus<span></span>SEO local<span></span>Livraison 72h–2 sem.<span></span>Mobile first<span></span>Restaurants<span></span>Artisans<span></span>Coiffeurs<span></span>Hôtels<span></span></span>
+    <span aria-hidden="true">Design premium<span></span>Copywriting inclus<span></span>SEO local<span></span>Livraison 72h–2 sem.<span></span>Mobile first<span></span>Restaurants<span></span>Artisans<span></span>Coiffeurs<span></span>Hôtels<span></span></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal in" style="transition-delay: 160ms;">
+      <div class="tag">Ce qu'on fait</div>
+      <h2>Un studio, tous vos projets digitaux.</h2>
+      <p>Du site web à l'app mobile, de l'IA au montage vidéo — une seule équipe.</p>
+    </div>
+    <div class="srv-cats">
+      <div class="srv-cat reveal in" style="transition-delay: 0ms;"><div class="ico"><img alt="Dév" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/💻"></div><h3>Développement</h3><ul><li>Développement de sites web</li><li>Développement d'applications mobiles</li><li>Développement de chatbots</li></ul></div>
+      <div class="srv-cat reveal in" style="transition-delay: 40ms;"><div class="ico"><img alt="IA" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🤖"></div><h3>Intelligence artificielle</h3><ul><li>Applications mobiles IA</li><li>Sites web IA &amp; logiciel</li><li>Chatbots d'IA</li><li>Intégrations IA</li><li>Agents intelligents</li><li>Conseil en technologie IA</li></ul></div>
+      <div class="srv-cat reveal in" style="transition-delay: 80ms;"><div class="ico"><img alt="Montage" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🎬"></div><h3>Services montage</h3><ul><li>Montage vidéo</li><li>Effets spéciaux</li><li>Intro &amp; outro vidéo</li><li>Sous-titres &amp; légendes</li><li>Publicités vidéo</li><li>Vidéos réseaux sociaux</li><li>Clips musicaux</li><li>Vidéos diaporama</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="soft">
+  <div class="wrap">
+    <div class="sec-head reveal in" style="transition-delay: 120ms;">
+      <div class="tag">Réalisations</div>
+      <h2>Spécialisés par secteur. Et ça se voit.</h2>
+      <p>Chaque industrie a ses codes. On les maîtrise — voici l'univers qu'on crée pour le vôtre.</p>
+    </div>
+    <div class="work-grid">
+      <a class="work-card wc1 reveal" href="https://wa.me/33620757517" style="transition-delay: 160ms;"><span class="k">Restauration</span><h3>Remplir les tables</h3><p>Réservation en ligne, menu digital, commande directe sans commission.</p></a>
+      <a class="work-card wc2 reveal" href="https://wa.me/33620757517" style="transition-delay: 0ms;"><span class="k">Beauté</span><h3>Agenda toujours plein</h3><p>Prise de RDV 24/7, galerie premium, rappels anti no-show.</p></a>
+      <a class="work-card wc3 reveal" href="https://wa.me/33620757517" style="transition-delay: 40ms;"><span class="k">Artisans</span><h3>Des leads qualifiés</h3><p>Devis en ligne, portfolio avant/après, 0 % de commission.</p></a>
+      <a class="work-card wc4 reveal" href="https://wa.me/33620757517" style="transition-delay: 80ms;"><span class="k">Sport &amp; Santé</span><h3>Vendre ses programmes</h3><p>Réservation de séances, vente en ligne, image qui inspire confiance.</p></a>
+      <a class="work-card wc5 reveal" href="https://wa.me/33620757517" style="transition-delay: 120ms;"><span class="k">Hôtellerie</span><h3>Récupérer ses marges</h3><p>Réservation directe, fini les 18 % de commission Booking.</p></a>
+      <a class="work-card wc6 reveal" href="https://wa.me/33620757517" style="transition-delay: 160ms;"><span class="k">Commerce local</span><h3>Exister en ligne</h3><p>Boutique vitrine, nouveautés, visible partout dans votre ville.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets">
+  <div class="wrap">
+    <div class="sec-head reveal" style="transition-delay: 0ms;"><div class="tag">Portfolio</div><h2>Nos meilleurs projets.</h2><p>Un aperçu de ce qu'on conçoit — du resto de quartier à la startup SaaS.</p></div>
+    <div class="proj-grid">
+      <article class="proj reveal" style="transition-delay: 40ms;"><div class="proj-thumb pt1"><img alt="Pizzeria" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🍕"></div><div class="proj-body"><span class="proj-tag">Pizzeria · Lyon</span><h3>La Bella Napoli</h3><p>Commande directe — 0 % de commission, +30 % de commandes en ligne.</p></div></article>
+      <article class="proj reveal" style="transition-delay: 80ms;"><div class="proj-thumb pt2"><img alt="Restaurant" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🍽️"></div><div class="proj-body"><span class="proj-tag">Restaurant · Paris</span><h3>Le Comptoir</h3><p>Réservation en ligne 24/7 et carte saisonnière.</p></div></article>
+      <article class="proj reveal" style="transition-delay: 120ms;"><div class="proj-thumb pt3"><img alt="Agence" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🏢"></div><div class="proj-body"><span class="proj-tag">Agence · Reims</span><h3>Studio Lumen</h3><p>Site vitrine premium, animations sobres, image haut de gamme.</p></div></article>
+      <article class="proj reveal" style="transition-delay: 160ms;"><div class="proj-thumb pt4"><img alt="SaaS" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/💠"></div><div class="proj-body"><span class="proj-tag">SaaS · B2B</span><h3>Flowtask</h3><p>Landing de conversion + onboarding clair.</p></div></article>
+      <article class="proj reveal" style="transition-delay: 0ms;"><div class="proj-thumb pt5"><img alt="Startup" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🚀"></div><div class="proj-body"><span class="proj-tag">Startup · Tech</span><h3>Nimbus</h3><p>Site de présentation pour levée de fonds.</p></div></article>
+      <article class="proj reveal" style="transition-delay: 40ms;"><div class="proj-thumb pt6"><img alt="E-commerce" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🛍️"></div><div class="proj-body"><span class="proj-tag">E-commerce · Shopify</span><h3>Maison Vél</h3><p>Boutique sur mesure, parcours d'achat fluide.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal" style="transition-delay: 80ms;">
+      <div class="tag">La méthode</div>
+      <h2>De zéro à un site en ligne. En 72h à 2 semaines.</h2>
+    </div>
+    <div class="proc-grid">
+      <div class="proc reveal" style="transition-delay: 120ms;"><div class="s">Étape 01</div><h3>Cadrage</h3><p>Un appel de 45 min pour comprendre votre business, vos clients et vos objectifs.</p></div>
+      <div class="proc reveal" style="transition-delay: 160ms;"><div class="s">Étape 02</div><h3>Message &amp; structure</h3><p>On structure chaque page avec un objectif clair. Le texte est pensé pour convaincre.</p></div>
+      <div class="proc reveal" style="transition-delay: 0ms;"><div class="s">Étape 03</div><h3>Design &amp; dev</h3><p>Maquette livrée vite, vous validez, on développe. Premium, rapide, mobile-first.</p></div>
+      <div class="proc reveal" style="transition-delay: 40ms;"><div class="s">Étape 04</div><h3>Mise en ligne</h3><p>Hébergement, domaine, SSL, analytics. Vous recevez les clés. Votre site tourne.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="offres" class="soft">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="transition-delay: 80ms;">
+      <div class="tag">Offres</div>
+      <h2>Des tarifs clairs. Pas de surprise.</h2>
+      <p>Quatre formules, du lancement au projet sur mesure. Tout est personnalisé — <strong style="color:var(--ink)">prix négociables selon votre projet.</strong></p>
+    </div>
+    <div class="tiers">
+      <div class="tier reveal" style="transition-delay: 120ms;"><div class="cat">Présence</div><div class="name">Démarrage</div><div class="price">599€ <small>HT</small></div><div class="desc">Pour celui qui n'a rien en ligne et veut enfin une vitrine propre et crédible.</div><ul><li>1 à 2 pages claires</li><li>Design propre, mobile-first</li><li>Formulaire de contact + Maps</li><li>Hébergement configuré</li><li>Livraison en 72h à 2 semaines</li></ul><a class="btn btn-ghost" href="https://wa.me/33620757517?text=Je%20veux%20l%27offre%20D%C3%A9marrage%20%C3%A0%20599%E2%82%AC">Démarrer</a></div>
+      <div class="tier reveal" style="transition-delay: 160ms;"><div class="cat">Visibilité</div><div class="name">Tremplin</div><div class="price">1 100€ <small>HT</small></div><div class="desc">Pour le pro local qui veut que Google lui envoie des clients sans payer de pub.</div><ul><li>Jusqu'à 3 pages stratégiques</li><li>Copywriting inclus</li><li>SEO local optimisé</li><li>Google My Business configuré</li><li>Livraison en 72h à 2 semaines</li></ul><a class="btn btn-ghost" href="https://wa.me/33620757517?text=Je%20veux%20l%27offre%20Tremplin%20%C3%A0%201100%E2%82%AC">Démarrer</a></div>
+      <div class="tier feat reveal" style="transition-delay: 0ms;"><div class="pop">★ Le plus choisi</div><div class="cat">Conversion</div><div class="name">Moteur</div><div class="price">2 900€ <small>HT</small></div><div class="desc">Pour le pro qui veut un site qui travaille à sa place : prospects qualifiés, RDV automatiques, image premium.</div><ul><li>5 à 7 pages orientées conversion</li><li>Copywriting avancé inclus</li><li>Design premium 100% sur mesure</li><li>SEO on-page complet + schema</li><li>Prise de RDV intégrée</li><li>2 révisions post-livraison</li></ul><a class="btn btn-blue" href="https://wa.me/33620757517?text=Je%20veux%20l%27offre%20Moteur%20%C3%A0%202900%E2%82%AC">Je veux le Moteur</a></div>
+      <div class="tier reveal" style="transition-delay: 40ms;"><div class="cat">Sur-mesure</div><div class="name">Premium</div><div class="price">14 000€ <small>HT</small></div><div class="desc">Pour les marques ambitieuses : sites créatifs immersifs niveau Awwwards, applications, e-commerce et IA — un écosystème digital complet.</div><ul><li>Site immersif (animations, 3D, scroll narratif)</li><li>Site ou application sur mesure</li><li>Pages illimitées / e-commerce</li><li>Intégrations IA &amp; automatisations</li><li>Identité visuelle complète</li><li>SEO avancé + performance</li><li>Accompagnement &amp; suivi dédiés</li></ul><a class="btn btn-ghost" href="https://wa.me/33620757517?text=Je%20veux%20l%27offre%20Premium%20%C3%A0%2014000%E2%82%AC">En parler</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- NIVEAU PREMIUM -->
+<section id="premium-level">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="transition-delay: 80ms;"><div class="tag">Offre Premium · 14 000€</div><h2>Le niveau de sites qu'on livre.</h2><p>Des expériences créatives sur mesure, pensées pour marquer les esprits — niveau Awwwards.</p></div>
+    <div class="proc-grid">
+      <div class="proc reveal" style="transition-delay: 120ms;"><div class="s" style="font-size:24px">✦</div><h3>Animations sur mesure</h3><p>Micro-interactions, transitions fluides et effets au scroll.</p></div>
+      <div class="proc reveal" style="transition-delay: 160ms;"><div class="s" style="font-size:24px">◍</div><h3>3D &amp; WebGL</h3><p>Éléments 3D interactifs et visuels immersifs.</p></div>
+      <div class="proc reveal" style="transition-delay: 0ms;"><div class="s" style="font-size:24px">↡</div><h3>Scroll narratif</h3><p>Une histoire qui se déroule au fil du défilement.</p></div>
+      <div class="proc reveal" style="transition-delay: 40ms;"><div class="s" style="font-size:24px">⚡</div><h3>Performance &amp; SEO</h3><p>Spectaculaire, mais rapide et bien référencé.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONS -->
+<section id="options" class="soft">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="transition-delay: 80ms;"><div class="tag">Options</div><h2>Boostez votre site.</h2><p>Des add-ons pour aller plus loin une fois votre site en ligne.</p></div>
+    <div class="ups-grid">
+      <div class="ups reveal" style="transition-delay: 120ms;"><div class="ups-ico"><img alt="ADS" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/📣"></div><h3>Pack design ADS / LinkedIn</h3><div class="ups-price">+390€</div><p>Des créatives pro pour vos pubs et posts (Meta, LinkedIn, Google). Visuels prêts à publier, déclinés à votre identité.</p><a class="btn btn-ghost" href="https://wa.me/33620757517?text=Je%20veux%20le%20Pack%20design%20ADS%2FLinkedIn%20%C3%A0%20%2B390%E2%82%AC">Ajouter</a></div>
+      <div class="ups reveal" style="transition-delay: 160ms;"><div class="ups-ico"><img alt="Google Ads" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🔍"></div><h3>Campagne Google Ads</h3><div class="ups-price">+750€</div><p><strong>Le principe :</strong> on crée et configure vos campagnes pour apparaître tout en haut de Google quand vos clients cherchent votre service. Ciblage mots-clés + zone, annonces optimisées, suivi des conversions — vous payez Google au clic, on pilote la stratégie.</p><a class="btn btn-blue" href="https://wa.me/33620757517?text=Je%20veux%20la%20campagne%20Google%20Ads%20%C3%A0%20%2B750%E2%82%AC">En parler</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-sec">
+  <div class="wrap quote reveal" style="transition-delay: 0ms;">
+    <div class="stars">★★★★★</div>
+    <blockquote>« Un site beau, rapide et qui rapporte vraiment. Livré dans les délais, et l'accompagnement derrière fait toute la différence. »</blockquote>
+    <div class="who"><strong>Thomas V.</strong> — Électricien, Nantes · 1ʳᵉ position Google local</div>
+  </div>
+</section>
+
+<!-- WHY / about -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal" style="transition-delay: 40ms;">
+      <div class="tag">Pourquoi nous</div>
+      <h2>Un studio à taille humaine. Pas une usine.</h2>
+      <p>On prend le temps de comprendre votre business, on écrit vos textes, on livre vite et on explique tout sans jargon. Pas d'abonnement caché, pas de surprise — juste un interlocuteur qui répond.</p>
+    </div>
+    <div class="proc-grid">
+      <div class="proc reveal" style="transition-delay: 80ms;"><div class="s"><img class="vico" alt="🎯" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🎯"></div><h3>Orienté résultats</h3><p>Chaque section a un but. On pense à vos clients avant de penser aux couleurs.</p></div>
+      <div class="proc reveal" style="transition-delay: 120ms;"><div class="s"><img class="vico" alt="✍️" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/✍️"></div><h3>Copywriting inclus</h3><p>Vous ne rédigez rien. On écrit un message clair qui parle à vos prospects.</p></div>
+      <div class="proc reveal" style="transition-delay: 160ms;"><div class="s"><img class="vico" alt="⚡" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/⚡"></div><h3>Vraiment rapide</h3><p>72h à 2 semaines, délais respectés. Votre temps a de la valeur, le nôtre aussi.</p></div>
+      <div class="proc reveal" style="transition-delay: 0ms;"><div class="s"><img class="vico" alt="🤝" loading="lazy" src="./Pixel Studio — Agence &amp; studio web à Reims et Paris_files/🤝"></div><h3>Accompagnement simple</h3><p>Un seul interlocuteur, des réponses rapides, jamais de jargon.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="soft">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="transition-delay: 40ms;">
+      <div class="tag">FAQ</div>
+      <h2>Les vraies questions.</h2>
+    </div>
+    <div class="faq reveal" style="transition-delay: 80ms;">
+      <details open=""><summary>Quels sont les délais de livraison ?</summary><div class="ans">Entre <strong>72h pour une vitrine simple</strong> et <strong>2 semaines pour un site complet</strong>. On fixe le délai exact lors de l'appel, selon la taille du projet.</div></details>
+      <details><summary>Vous rédigez vraiment mes textes ?</summary><div class="ans">On pose les bonnes questions lors de l'appel et on s'occupe de tout. <strong>Vous recevez des textes prêts à publier</strong>, pensés pour convaincre. Vous relisez, on ajuste. Inclus dans toutes les offres.</div></details>
+      <details><summary>Pourquoi pas un Wix ou Squarespace à 15€/mois ?</summary><div class="ans">Wix est bien pour tester une idée. Mais vos clients voient la différence en 3 secondes. Un site sur mesure dit <strong>« je suis un professionnel sérieux »</strong> — et ça change le taux de conversion.</div></details>
+      <details><summary>Je peux modifier le site moi-même ensuite ?</summary><div class="ans">Oui. On vous forme en 20 minutes. <strong>Changer un texte, une photo, un prix</strong> se fait depuis votre téléphone en quelques secondes.</div></details>
+      <details><summary>Y a-t-il des frais cachés ?</summary><div class="ans">Non. Le site est à vous. L'hébergement coûte environ <strong>5–10€/mois</strong> que vous payez directement. Maintenance optionnelle si vous voulez qu'on gère tout.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap reveal" style="transition-delay: 120ms;">
+    <h2>On parle de votre projet ?</h2>
+    <p>30 minutes, gratuit, sans engagement. On regarde votre situation et on vous dit honnêtement ce qu'on peut faire pour vous. Nous accordons aussi une importance particulière à la cybersécurité, afin de garantir la fiabilité et la protection de vos données.</p>
+    <div class="row">
+      <a class="btn btn-blue" href="https://wa.me/33620757517?text=Bonjour%2C%20je%20souhaite%20un%20appel%20gratuit%20avec%20Pixel%20Studio%20%F0%9F%91%8B">Réserver un appel gratuit
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a class="btn btn-ghost" href="https://wa.me/33620757517">Écrire sur WhatsApp</a>
+    </div>
+    <div class="feats">
+      <span>Réponse rapide</span>
+      <span>Zéro engagement</span>
+      <span>Livré en 72h à 2 semaines</span>
+      <span>Copywriting inclus</span>
+      <span>Données protégées</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#top" class="logo">Pixel<span> Studio</span></a>
+        <p>Studio de web design à Reims et Paris. On crée des sites qui travaillent vraiment pour les pros.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Services</h4>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#services">Sites vitrine</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#services">Refonte &amp; UX</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#services">SEO local</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#services">Maintenance</a>
+        </div>
+        <div class="foot-col">
+          <h4>Secteurs</h4>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#work">Restauration</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#work">Beauté</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#work">Artisans</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#work">Hôtellerie</a>
+        </div>
+        <div class="foot-col">
+          <h4>Contact</h4>
+          <a href="https://wa.me/33620757517">WhatsApp · 06 20 75 75 17</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#offres">Nos offres</a>
+          <a href="file:///C:/Users/Asus%20Tuf%20F15/Claude/Projects/pixel%20web%20design%20agency/index.html#faq">FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Pixel Studio · Studio web · France</span>
+      <span>Sites web qui convertissent</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/33620757517?text=Bonjour%2C%20je%20veux%20discuter%20d%27un%20projet%20%F0%9F%91%8B">💬 WhatsApp</a>
+
+<script>
+// Nav scrolled state
+const header=document.getElementById('header');
+const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>20);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// Mobile menu
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>menu.classList.toggle('open'));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+
+// Reveal on scroll
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%5*40)+'ms';io.observe(el);});
+const words=['restaurants','pizzerias','kebabs','agences','SaaS','startups','artisans','coachs','hôtels','commerces'];
+let wi=0;const rot=document.getElementById('rotator');
+if(rot){setInterval(()=>{wi=(wi+1)%words.length;rot.style.animation='none';void rot.offsetWidth;rot.textContent=words[wi];rot.style.animation='';},2000);}
+</script>
+
+</body></html>
